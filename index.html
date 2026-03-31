@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Diario de la Costa - El portal de noticias de Necochea y Quequén. Información local comprometida con la comunidad." />
+  <meta name="keywords" content="Necochea, Quequén, noticias, diario, policiales, política, costa bonaerense" />
+  <title>Diario de la Costa — Noticias de Necochea y Quequén</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BARRA DE UTILIDADES -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <span class="utility-date" id="currentDate"></span>
+      <div class="utility-right">
+        <span class="utility-weather">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+          22°C — Parcialmente nublado
+        </span>
+        <span class="utility-divider">|</span>
+        <a href="#" class="utility-link">Suscribirse</a>
+        <span class="utility-divider">|</span>
+        <a href="#" class="utility-link">Edición Impresa</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER PRINCIPAL -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-logo">
+        <div class="logo-edition">Necochea-Quequén, Buenos Aires</div>
+        <h1 class="logo-title">Diario<br/><span>de la Costa</span></h1>
+        <div class="logo-tagline">Voz de la costa bonaerense</div>
+      </div>
+      <div class="header-ad-placeholder">
+        <span>PUBLICIDAD</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVEGACIÓN -->
+  <nav class="main-nav" role="navigation" aria-label="Categorías principales">
+    <div class="container">
+      <button class="nav-hamburger" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="index.html" class="nav-link active">Inicio</a></li>
+        <li><a href="loteria.html" class="nav-link">Lotería Provincial</a></li>
+        <li><a href="policiales.html" class="nav-link">Policiales</a></li>
+        <li><a href="politica.html" class="nav-link">Política</a></li>
+        <li><a href="necochea.html" class="nav-link">Necochea</a></li>
+        <li><a href="quequen.html" class="nav-link">Quequén</a></li>
+        <li><a href="el-mar.html" class="nav-link">El Mar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- TICKER ÚLTIMO MOMENTO -->
+  <section class="ticker-section" aria-label="Último momento">
+    <div class="container ticker-inner">
+      <span class="ticker-label">ÚLTIMO MOMENTO</span>
+      <div class="ticker-wrapper">
+        <div class="ticker-track" id="tickerTrack">
+          <span class="ticker-item">Intendente anuncia nuevas obras en el puerto de Quequén para el segundo semestre</span>
+          <span class="ticker-sep">·</span>
+          <span class="ticker-item">Temporal afecta el frente costero: Prefectura recomienda no ingresar al mar</span>
+          <span class="ticker-sep">·</span>
+          <span class="ticker-item">Operativo policial en barrio Miramar: detienen a tres personas con estupefacientes</span>
+          <span class="ticker-sep">·</span>
+          <span class="ticker-item">Municipalidad lanza plan de becas para estudiantes universitarios de Necochea</span>
+          <span class="ticker-sep">·</span>
+          <span class="ticker-item">Exportaciones del Puerto Quequén crecen un 12% en el primer trimestre del año</span>
+          <span class="ticker-sep">·</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="main-content">
+    <div class="container content-layout">
+
+      <!-- GRILLA DE NOTICIAS -->
+      <section class="news-grid" aria-label="Noticias principales">
+
+        <!-- NOTICIA PRINCIPAL -->
+        <article class="news-featured" aria-label="Noticia destacada">
+          <div class="featured-image-wrap">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80" alt="Puerto Quequén al atardecer" class="featured-image" />
+            <div class="featured-overlay"></div>
+          </div>
+          <div class="featured-content">
+            <span class="badge badge-red">DESTACADO</span>
+            <h2 class="featured-title">Puerto Quequén registra récord histórico de exportaciones en el primer trimestre de 2026</h2>
+            <p class="featured-excerpt">El complejo portuario superó las 3,2 millones de toneladas exportadas entre enero y marzo, consolidándose como uno de los puertos agroindustriales más activos del país. Las autoridades proyectan inversiones millonarias para ampliar la capacidad operativa.</p>
+            <div class="featured-meta">
+              <span class="meta-category">Economía</span>
+              <span class="meta-date" data-date="2026-03-31">31 de marzo de 2026</span>
+              <a href="#" class="read-more">Leer nota completa →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- NOTICIAS SECUNDARIAS -->
+        <div class="news-secondary-grid">
+
+          <article class="news-card">
+            <a href="#" class="card-image-link">
+              <img src="https://images.unsplash.com/photo-1519451241324-20b4ea2c4220?w=500&q=80" alt="Playa de Necochea" class="card-image" />
+            </a>
+            <div class="card-body">
+              <span class="badge badge-blue">LOCALES</span>
+              <h3 class="card-title"><a href="#">Municipio aprueba plan de renovación del frente costero con inversión de $2.000 millones</a></h3>
+              <p class="card-excerpt">El proyecto contempla la remodelación de la Avenida 2 y la construcción de nuevos espacios verdes desde el Parque Miguel Lillo hasta la desembocadura del río.</p>
+              <div class="card-meta">
+                <time class="meta-date small">30 mar 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a href="#" class="card-image-link">
+              <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=500&q=80" alt="Municipalidad de Necochea" class="card-image" />
+            </a>
+            <div class="card-body">
+              <span class="badge badge-red">POLÍTICA</span>
+              <h3 class="card-title"><a href="#">Concejo Deliberante sesiona hoy: en agenda, ordenanza de tránsito y presupuesto 2027</a></h3>
+              <p class="card-excerpt">La sesión ordinaria del cuerpo comenzará a las 18 horas. Se esperan debates por la reglamentación de mototaxis y el incremento de tasas municipales.</p>
+              <div class="card-meta">
+                <time class="meta-date small">31 mar 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a href="#" class="card-image-link">
+              <img src="https://images.unsplash.com/photo-1617575521317-d2974f3b56d2?w=500&q=80" alt="Policiales Necochea" class="card-image" />
+            </a>
+            <div class="card-body">
+              <span class="badge badge-dark">POLICIALES</span>
+              <h3 class="card-title"><a href="#">Desbaratan banda dedicada al robo de autopartes en barrio Miramar tras meses de investigación</a></h3>
+              <p class="card-excerpt">La División Investigaciones de la Comisaría Primera detuvo a cuatro personas y secuestró herramientas y vehículos utilizados en los ilícitos.</p>
+              <div class="card-meta">
+                <time class="meta-date small">31 mar 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a href="#" class="card-image-link">
+              <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=500&q=80" alt="Deportes Necochea" class="card-image" />
+            </a>
+            <div class="card-body">
+              <span class="badge badge-green">DEPORTES</span>
+              <h3 class="card-title"><a href="#">Racing de Necochea vence al líder y se mete en la lucha por el torneo regional de fútbol</a></h3>
+              <p class="card-excerpt">Con goles de Ramírez y Fenández, el equipo local logró una victoria clave 2 a 1 ante el puntero del campeonato bonaerense.</p>
+              <div class="card-meta">
+                <time class="meta-date small">30 mar 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a href="#" class="card-image-link">
+              <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=500&q=80" alt="Educación Necochea" class="card-image" />
+            </a>
+            <div class="card-body">
+              <span class="badge badge-blue">SOCIEDAD</span>
+              <h3 class="card-title"><a href="#">Escuela Técnica N°1 de Necochea inaugura laboratorio de robótica con financiamiento provincial</a></h3>
+              <p class="card-excerpt">El establecimiento recibió equipamiento por más de $15 millones para fortalecer la formación tecnológica de sus 800 alumnos.</p>
+              <div class="card-meta">
+                <time class="meta-date small">29 mar 2026</time>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <a href="#" class="card-image-link">
+              <img src="https://images.unsplash.com/photo-1467533003447-e295ff1b0435?w=500&q=80" alt="Turismo Necochea" class="card-image" />
+            </a>
+            <div class="card-body">
+              <span class="badge badge-orange">NECOCHEA</span>
+              <h3 class="card-title"><a href="#">Temporada 2025-2026 cierra con cifras récord: más de 800.000 turistas visitaron Necochea</a></h3>
+              <p class="card-excerpt">La Secretaría de Turismo confirmó que la ocupación hotelera promedió el 94% durante enero y febrero, superando todas las proyecciones.</p>
+              <div class="card-meta">
+                <time class="meta-date small">28 mar 2026</time>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar" aria-label="Contenido complementario">
+
+        <!-- LO MÁS LEÍDO -->
+        <section class="widget" aria-labelledby="mas-leido-title">
+          <h2 class="widget-title" id="mas-leido-title">
+            <span class="widget-title-accent">Lo más leído</span>
+          </h2>
+          <ol class="most-read-list">
+            <li class="most-read-item">
+              <span class="most-read-num">01</span>
+              <a href="#" class="most-read-link">Escándalo en el municipio: concejal acusado de malversación de fondos públicos</a>
+            </li>
+            <li class="most-read-item">
+              <span class="most-read-num">02</span>
+              <a href="#" class="most-read-link">Puerto Quequén bate récord histórico de exportaciones en el primer trimestre</a>
+            </li>
+            <li class="most-read-item">
+              <span class="most-read-num">03</span>
+              <a href="#" class="most-read-link">Temporal en la costa: se registraron olas de hasta 4 metros frente al balneario</a>
+            </li>
+            <li class="most-read-item">
+              <span class="most-read-num">04</span>
+              <a href="#" class="most-read-link">Nueva licitación para el hospital municipal: obras arrancarían en mayo</a>
+            </li>
+            <li class="most-read-item">
+              <span class="most-read-num">05</span>
+              <a href="#" class="most-read-link">Racing vence al líder y se ilusiona con el campeonato bonaerense</a>
+            </li>
+          </ol>
+        </section>
+
+        <!-- FARMACIAS DE TURNO -->
+        <section class="widget widget-pharmacy" aria-labelledby="farmacias-title">
+          <h2 class="widget-title" id="farmacias-title">
+            <span class="widget-title-accent">Farmacias de Turno</span>
+          </h2>
+          <div class="pharmacy-date" id="pharmacyDate"></div>
+          <ul class="pharmacy-list">
+            <li class="pharmacy-item">
+              <div class="pharmacy-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <strong>Farmacia Del Pueblo</strong>
+                <span>Calle 59 Nº 3140 · Tel: 432-1234</span>
+                <span class="pharmacy-hours">8:00 a 22:00 hs</span>
+              </div>
+            </li>
+            <li class="pharmacy-item">
+              <div class="pharmacy-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <strong>Farmacia Central</strong>
+                <span>Av. 59 y Calle 62 · Tel: 432-5678</span>
+                <span class="pharmacy-hours">Guardia 24 hs</span>
+              </div>
+            </li>
+            <li class="pharmacy-item">
+              <div class="pharmacy-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <div>
+                <strong>Farmacia Quequén</strong>
+                <span>Blvd. Buenos Aires 920 · Tel: 463-0011</span>
+                <span class="pharmacy-hours">9:00 a 21:00 hs</span>
+              </div>
+            </li>
+          </ul>
+          <p class="pharmacy-note">* Información actualizada diariamente</p>
+        </section>
+
+        <!-- PUBLICIDAD SIDEBAR -->
+        <div class="widget widget-ad">
+          <span>ESPACIO PUBLICITARIO</span>
+          <small>300 × 250 px</small>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <section class="widget widget-newsletter" aria-labelledby="newsletter-title">
+          <h2 class="widget-title" id="newsletter-title">
+            <span class="widget-title-accent">Newsletter</span>
+          </h2>
+          <p class="newsletter-desc">Recibí las noticias más importantes de Necochea en tu correo cada mañana.</p>
+          <form class="newsletter-form" onsubmit="return false;">
+            <input type="email" class="newsletter-input" placeholder="Tu correo electrónico" aria-label="Email para newsletter" />
+            <button type="submit" class="newsletter-btn">Suscribirme</button>
+          </form>
+        </section>
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">Diario<br/><span>de la Costa</span></div>
+        <p class="footer-desc">El portal de noticias de la costa de Necochea y Quequén. Información local comprometida con la comunidad.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.95C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="#fff" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Mapa del sitio">
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-title">Secciones</h3>
+          <ul>
+            <li><a href="loteria.html">Lotería Provincial</a></li>
+            <li><a href="policiales.html">Policiales</a></li>
+            <li><a href="politica.html">Política</a></li>
+            <li><a href="necochea.html">Necochea</a></li>
+            <li><a href="quequen.html">Quequén</a></li>
+            <li><a href="el-mar.html">El Mar</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-title">Más noticias</h3>
+          <ul>
+            <li><a href="#">Deportes</a></li>
+            <li><a href="#">Economía</a></li>
+            <li><a href="#">Sociedad</a></li>
+            <li><a href="#">Turismo</a></li>
+            <li><a href="#">Cultura</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-title">El Diario</h3>
+          <ul>
+            <li><a href="#">Quiénes somos</a></li>
+            <li><a href="#">Publicidad</a></li>
+            <li><a href="#">Contacto</a></li>
+            <li><a href="#">Trabaje con nosotros</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav-col">
+          <h3 class="footer-nav-title">Contacto</h3>
+          <address class="footer-address">
+            <p>Necochea, Buenos Aires</p>
+            <p>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:inline;vertical-align:middle;margin-right:4px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 0C5.373 0 0 5.373 0 12c0 2.117.554 4.106 1.523 5.832L.057 23.998l6.266-1.446A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.626 0 11.999 0zm.001 21.818a9.818 9.818 0 0 1-5.001-1.369l-.36-.214-3.72.859.881-3.617-.235-.374A9.818 9.818 0 0 1 2.182 12c0-5.42 4.399-9.818 9.818-9.818 5.42 0 9.818 4.398 9.818 9.818 0 5.42-4.398 9.818-9.818 9.818z"/></svg>
+              <a href="https://wa.me/5402262420000" class="whatsapp-link">02262 420000</a>
+            </p>
+            <p><a href="mailto:redaccion@delacostanenecochea.com">redaccion@delacostanenecochea.com</a></p>
+          </address>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear"></span> Diario de la Costa. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+          <a href="#">Política de privacidad</a>
+          <span>·</span>
+          <a href="#">Términos de uso</a>
+          <span>·</span>
+          <a href="#">Aviso legal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
